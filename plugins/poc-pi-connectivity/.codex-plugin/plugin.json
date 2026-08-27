@@ -1,0 +1,21 @@
+{
+  "name": "poc-pi-connectivity",
+  "version": "1.0.0",
+  "description": "Puente local de Codex hacia el endpoint HTTP /sql del POC PI en SurrealDB.",
+  "author": {
+    "name": "POC PI",
+    "email": "claude@etixen.com"
+  },
+  "license": "MIT",
+  "keywords": ["surrealdb", "connectivity", "http", "mcp"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "POC PI Connectivity",
+    "shortDescription": "Conecta Codex con el endpoint HTTP de SurrealDB del POC PI",
+    "longDescription": "Adaptador local mínimo: Codex habla MCP por stdio con un proceso Python local, y ese proceso reenvía la consulta por HTTP POST al endpoint /sql de SurrealDB.",
+    "developerName": "POC PI",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "defaultPrompt": ["Comprobá la conexión con el POC PI usando RETURN 1;"]
+  }
+}

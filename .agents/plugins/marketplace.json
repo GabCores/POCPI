@@ -1,0 +1,20 @@
+{
+  "name": "poc-pi-local",
+  "interface": {
+    "displayName": "POC PI Local"
+  },
+  "plugins": [
+    {
+      "name": "poc-pi-connectivity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/poc-pi-connectivity"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
