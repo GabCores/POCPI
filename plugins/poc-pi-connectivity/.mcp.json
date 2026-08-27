@@ -1,17 +1,17 @@
 {
-  "mcpServers": {
-    "poc-pi-surrealdb": {
-      "type": "stdio",
-      "cwd": ".",
-      "command": "python",
-      "args": ["./server/main.py"],
-      "env": {
-        "SURREAL_URL": "https://leif-uncountermandable-serenity.ngrok-free.dev",
-        "SURREAL_NS": "poc",
-        "SURREAL_DB": "PI",
-        "SURREAL_USER": "",
-        "SURREAL_PASS": ""
-      }
-    }
+  "poc-pi-surrealdb": {
+    "command": "python",
+    "args": ["-u", "./server/main.py"],
+    "cwd": ".",
+    "env": {
+      "SURREAL_URL": "https://leif-uncountermandable-serenity.ngrok-free.dev",
+      "SURREAL_NS": "poc",
+      "SURREAL_DB": "PI",
+      "SURREAL_USER": "",
+      "SURREAL_PASS": "",
+      "SURREAL_TIMEOUT_SECONDS": "5"
+    },
+    "startup_timeout_sec": 5,
+    "tool_timeout_sec": 8
   }
 }
